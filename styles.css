@@ -12,6 +12,129 @@
     --transition: all 0.3s ease;
 }
 
+/* 深色模式变量 */
+[data-theme="dark"] {
+    --primary-color: #ffb300;
+    --secondary-color: #ff8f00;
+    --accent-color: #ffa726;
+    --text-color: #e0e0e0;
+    --text-light: #b0b0b0;
+    --bg-color: #121212;
+    --bg-light: #1e1e1e;
+    --card-bg: #2d2d2d;
+    --border-color: #ff9800;
+    --shadow: 0 10px 30px rgba(255, 179, 0, 0.2);
+}
+
+/* 深色模式下的导航栏 */
+[data-theme="dark"] .navbar {
+    background-color: #1a1a1a;
+    border-bottom: 1px solid #333;
+}
+
+[data-theme="dark"] .nav-logo h1,
+[data-theme="dark"] .nav-link {
+    color: #e0e0e0;
+}
+
+[data-theme="dark"] .nav-link:hover {
+    color: #ffb300;
+}
+
+/* 深色模式下的英雄区域 */
+[data-theme="dark"] .hero {
+    background: linear-gradient(135deg, rgba(18, 18, 18, 0.9), rgba(30, 30, 30, 0.9)), url('https://images.unsplash.com/photo-1559827260-dc66d52bef19?w=1920&h=1080&fit=crop') center/cover;
+    background-blend-mode: multiply;
+}
+
+/* 深色模式下的卡片 */
+[data-theme="dark"] .card,
+[data-theme="dark"] .project-card,
+[data-theme="dark"] .timeline-item,
+[data-theme="dark"] .achievement-item {
+    background-color: var(--card-bg);
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.3);
+}
+
+[data-theme="dark"] .card:hover,
+[data-theme="dark"] .project-card:hover {
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.4);
+}
+
+/* 深色模式下的表单 */
+[data-theme="dark"] .form-group input,
+[data-theme="dark"] .form-group textarea {
+    background-color: #2d2d2d;
+    color: #e0e0e0;
+    border-color: #444;
+}
+
+[data-theme="dark"] .form-group input:focus,
+[data-theme="dark"] .form-group textarea:focus {
+    border-color: var(--primary-color);
+    box-shadow: 0 0 0 2px rgba(255, 179, 0, 0.2);
+}
+
+/* 深色模式下的按钮 */
+[data-theme="dark"] .cta-button,
+[data-theme="dark"] .submit-btn {
+    background: linear-gradient(135deg, var(--primary-color), var(--secondary-color));
+}
+
+/* 深色模式下的页脚 */
+[data-theme="dark"] footer {
+    background: linear-gradient(135deg, #0a0a0a 0%, #1a1a1a 50%, #0a0a0a 100%);
+}
+
+[data-theme="dark"] .footer-section h3 {
+    color: var(--primary-color);
+}
+
+[data-theme="dark"] .footer-section h3::after {
+    background: linear-gradient(90deg, var(--primary-color), #2d2d2d);
+}
+
+[data-theme="dark"] .footer-section ul li a,
+[data-theme="dark"] .social-links a,
+[data-theme="dark"] .contact-info-footer p {
+    color: #b0b0b0;
+}
+
+[data-theme="dark"] .footer-section ul li a:hover,
+[data-theme="dark"] .social-links a:hover {
+    color: var(--primary-color);
+}
+
+[data-theme="dark"] .footer-bottom {
+    border-top-color: #333;
+    color: #888;
+}
+
+[data-theme="dark"] .footer-bottom::before {
+    color: var(--primary-color);
+}
+
+/* 深色模式下的技能标签 */
+[data-theme="dark"] .skill-tag {
+    color: #121212;
+    font-weight: 600;
+}
+
+/* 深色模式下的主题按钮 */
+[data-theme="dark"] .theme-btn {
+    border-color: var(--primary-color);
+    color: var(--primary-color);
+}
+
+[data-theme="dark"] .theme-btn:hover {
+    background: var(--primary-color);
+    color: #121212;
+}
+
+[data-theme="dark"] .theme-icon::before {
+    content: '☀️';
+}
+
 /* 基本重置样式 */
 * {
     margin: 0;
@@ -55,6 +178,26 @@ body {
     display: flex;
     justify-content: space-between;
     align-items: center;
+    gap: 1rem;
+}
+
+.nav-logo {
+    flex-shrink: 0;
+}
+
+.nav-menu {
+    display: flex;
+    list-style: none;
+    gap: 2rem;
+    margin: 0;
+    padding: 0;
+}
+
+.nav-controls {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    margin-left: auto;
 }
 
 .nav-logo h1 {
@@ -80,13 +223,13 @@ body {
 }
 
 .language-toggle {
-    margin-left: 2rem;
+    margin-left: 1rem;
 }
 
 .lang-toggle {
-    background: rgba(255,255,255,0.2);
-    border: 2px solid white;
-    color: white;
+    background: transparent;
+    border: 2px solid var(--primary-color);
+    color: var(--primary-color);
     padding: 0.5rem 1rem;
     border-radius: 20px;
     cursor: pointer;
@@ -95,8 +238,35 @@ body {
 }
 
 .lang-toggle:hover {
-    background: white;
-    color: #2c3e50;
+    background: var(--primary-color);
+    color: white;
+    transform: scale(1.05);
+}
+
+/* 主题切换按钮 */
+.theme-toggle {
+    margin-left: 0.5rem;
+}
+
+.theme-btn {
+    background: transparent;
+    border: 2px solid var(--primary-color);
+    color: var(--primary-color);
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    cursor: pointer;
+    font-size: 1.2rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: all 0.3s ease;
+}
+
+.theme-btn:hover {
+    background: var(--primary-color);
+    color: white;
+    transform: scale(1.1);
 }
 
 .hamburger {
@@ -599,39 +769,134 @@ main {
 
 /* 页脚 */
 footer {
-    background: linear-gradient(135deg, var(--primary-color), var(--secondary-color));
-    color: white;
-    text-align: center;
-    padding: 40px 0;
+    background: linear-gradient(135deg, #2c3e50 0%, #34495e 50%, #2c3e50 100%);
+    color: #ecf0f1;
+    padding: 60px 0 30px;
     position: relative;
+    overflow: hidden;
 }
 
 footer::before {
-    content: '🐰 咿呀哈！感谢你的访问！🐰';
+    content: '';
     position: absolute;
-    top: 50%;
-    left: 50%;
-    transform: translate(-50%, -50%);
-    font-size: 1.2rem;
-    font-weight: bold;
-    animation: float 2s ease-in-out infinite;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 1px;
+    background: linear-gradient(90deg, transparent, #3498db, transparent);
+}
+
+.footer-content {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 3rem;
+    margin-bottom: 2rem;
+    position: relative;
+    z-index: 1;
+}
+
+.footer-section {
+    text-align: left;
+}
+
+.footer-section h3 {
+    color: #3498db;
+    margin-bottom: 1.5rem;
+    font-size: 1.3rem;
+    font-weight: 600;
+    position: relative;
+    padding-bottom: 0.5rem;
+}
+
+.footer-section h3::after {
+    content: '';
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 40px;
+    height: 2px;
+    background: linear-gradient(90deg, #3498db, #2c3e50);
+    border-radius: 1px;
+}
+
+.footer-section ul {
+    list-style: none;
+    padding: 0;
+}
+
+.footer-section ul li {
+    margin-bottom: 0.8rem;
+}
+
+.footer-section ul li a {
+    color: #bdc3c7;
+    text-decoration: none;
+    transition: all 0.3s ease;
+    display: inline-block;
+    padding: 0.2rem 0;
+}
+
+.footer-section ul li a:hover {
+    color: #3498db;
+    transform: translateX(5px);
+}
+
+.footer-section p {
+    color: #bdc3c7;
+    margin-bottom: 0.5rem;
+    line-height: 1.6;
+}
+
+.contact-info-footer p {
+    display: flex;
+    align-items: center;
+    margin-bottom: 0.8rem;
+    font-size: 0.95rem;
+}
+
+.contact-info-footer p::before {
+    margin-right: 0.5rem;
+    font-size: 1.1rem;
 }
 
 .social-links {
     margin-top: 1rem;
     display: flex;
-    justify-content: center;
-    gap: 2rem;
+    flex-direction: column;
+    gap: 0.8rem;
 }
 
 .social-links a {
-    color: #ecf0f1;
+    color: #bdc3c7;
     text-decoration: none;
-    transition: color 0.3s ease;
+    transition: all 0.3s ease;
+    display: flex;
+    align-items: center;
+    padding: 0.5rem 0;
 }
 
 .social-links a:hover {
     color: #3498db;
+    transform: translateX(5px);
+}
+
+.footer-bottom {
+    text-align: center;
+    padding-top: 2rem;
+    border-top: 1px solid #34495e;
+    color: #7f8c8d;
+    font-size: 0.9rem;
+    position: relative;
+}
+
+.footer-bottom::before {
+    content: '🐰 咿呀哈！感谢你的访问！🐰';
+    display: block;
+    margin-bottom: 1rem;
+    color: #3498db;
+    font-size: 1rem;
+    font-weight: 500;
+    animation: float 2s ease-in-out infinite;
 }
 
 /* 动画效果 */

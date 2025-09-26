@@ -29,8 +29,15 @@
                         <a href="#contact" class="nav-link" data-lang="nav_contact">联系</a>
                     </li>
                 </ul>
-                <div class="language-toggle">
-                    <button class="lang-toggle" onclick="toggleLanguage()" title="Switch to English">EN</button>
+                <div class="nav-controls">
+                    <div class="language-toggle">
+                        <button class="lang-toggle" onclick="toggleLanguage()" title="Switch to English">EN</button>
+                    </div>
+                    <div class="theme-toggle">
+                        <button class="theme-btn" onclick="toggleTheme()" title="切换主题">
+                            <span class="theme-icon">🌙</span>
+                        </button>
+                    </div>
                 </div>
                 <div class="hamburger">
                     <span class="bar"></span>
@@ -44,8 +51,8 @@
     <main>
         <section id="home" class="hero">
             <div class="hero-content">
-                <h1 class="hero-title" data-lang="hero_title">🌸 咿呀哈！乌萨奇 🌸</h1>
-                        <p class="hero-subtitle" data-lang="hero_subtitle">Chiikawa 世界最可爱的黄色小兔子！</p>
+                <h1 class="hero-title" data-lang="hero_title">乌萨奇！</h1>
+                        <p class="hero-subtitle" data-lang="hero_subtitle">Chiikawa 世界最可爱的黄色小兔子</p>
                 <button class="cta-button" onclick="scrollToSection('projects')" data-lang="cta_button">查看我的作品</button>
             </div>
         </section>
@@ -126,7 +133,7 @@
                 <div class="projects-grid">
                     <div class="project-card" onclick="showProjectDetails('project1')">
                         <div class="project-image">
-                            <img src="images/project1.jpg" alt="项目1" onerror="this.src='images/default-project.jpg'">
+                            <img src="https://images.unsplash.com/photo-1677442136019-21780ecad995?w=400&h=250&fit=crop" alt="智能AI助手" onerror="this.src='images/1.png'">
                         </div>
                         <div class="project-info">
                             <h3 data-lang="project1_title">智能AI助手</h3>
@@ -139,7 +146,7 @@
                     </div>
                     <div class="project-card" onclick="showProjectDetails('project2')">
                         <div class="project-image">
-                            <img src="images/project2.jpg" alt="项目2" onerror="this.src='images/default-project.jpg'">
+                            <img src="https://images.unsplash.com/photo-1516116216624-53e697fedbea?w=400&h=250&fit=crop" alt="企业级Java应用" onerror="this.src='images/1.png'">
                         </div>
                         <div class="project-info">
                             <h3 data-lang="project2_title">企业级Java应用</h3>
@@ -152,7 +159,7 @@
                     </div>
                     <div class="project-card" onclick="showProjectDetails('project3')">
                         <div class="project-image">
-                            <img src="images/project3.jpg" alt="项目3" onerror="this.src='images/default-project.jpg'">
+                            <img src="https://images.unsplash.com/photo-1488646953014-85cb44e25828?w=400&h=250&fit=crop" alt="旅游分享平台" onerror="this.src='images/1.png'">
                         </div>
                         <div class="project-info">
                             <h3 data-lang="project3_title">旅游分享平台</h3>
@@ -226,15 +233,17 @@
                 <div class="footer-section">
                     <h3 data-lang="footer_social">社交媒体</h3>
                     <div class="social-links">
-                        <a href="#" onclick="openSocialLink('github')">GitHub</a>
-                        <a href="#" onclick="openSocialLink('linkedin')">LinkedIn</a>
-                        <a href="#" onclick="openSocialLink('twitter')">Twitter</a>
+                        <a href="#" onclick="openSocialLink('github')">💻 GitHub</a>
+                        <a href="#" onclick="openSocialLink('linkedin')">💼 LinkedIn</a>
+                        <a href="#" onclick="openSocialLink('twitter')">🐦 Twitter</a>
                     </div>
                 </div>
                 <div class="footer-section">
                     <h3 data-lang="footer_contact">联系方式</h3>
-                    <p data-lang="footer_email">邮箱: 634009266@qq.com</p>
-                    <p data-lang="footer_address">地址: 中国，北京</p>
+                    <div class="contact-info-footer">
+                        <p data-lang="footer_email">📧 634009266@qq.com</p>
+                        <p data-lang="footer_address">📍 中国，北京</p>
+                    </div>
                 </div>
             </div>
             <div class="footer-bottom">

@@ -412,3 +412,68 @@ window.addEventListener('load', function() {
 // 控制台输出欢迎信息
 console.log('%c欢迎来到我的作品集网站！', 'color: #3498db; font-size: 20px; font-weight: bold;');
 console.log('%c如果您对代码感兴趣，欢迎查看源码！', 'color: #27ae60; font-size: 16px;');
+
+// 主题切换功能
+function toggleTheme() {
+    const html = document.documentElement;
+    const themeBtn = document.querySelector('.theme-btn');
+    const themeIcon = document.querySelector('.theme-icon');
+    
+    // 获取当前主题
+    const currentTheme = html.getAttribute('data-theme');
+    
+    if (currentTheme === 'dark') {
+        // 切换到浅色模式
+        html.removeAttribute('data-theme');
+        localStorage.setItem('theme', 'light');
+        themeIcon.textContent = '🌙';
+        themeBtn.title = '切换到深色模式';
+    } else {
+        // 切换到深色模式
+        html.setAttribute('data-theme', 'dark');
+        localStorage.setItem('theme', 'dark');
+        themeIcon.textContent = '☀️';
+        themeBtn.title = '切换到浅色模式';
+    }
+}
+
+// 初始化主题
+function initTheme() {
+    const savedTheme = localStorage.getItem('theme');
+    const html = document.documentElement;
+    const themeBtn = document.querySelector('.theme-btn');
+    const themeIcon = document.querySelector('.theme-icon');
+    
+    if (savedTheme === 'dark') {
+        html.setAttribute('data-theme', 'dark');
+        themeIcon.textContent = '☀️';
+        themeBtn.title = '切换到浅色模式';
+    } else {
+        html.removeAttribute('data-theme');
+        themeIcon.textContent = '🌙';
+        themeBtn.title = '切换到深色模式';
+    }
+}
+
+// 页面加载时初始化主题
+document.addEventListener('DOMContentLoaded', function() {
+    initTheme();
+});
+
+// 监听系统主题变化
+if (window.matchMedia) {
+    const mediaQuery = window.matchMedia('(prefers-color-scheme: dark)');
+    
+    // 如果用户没有手动设置过主题，则跟随系统
+    mediaQuery.addListener(function(e) {
+        if (!localStorage.getItem('theme')) {
+            if (e.matches) {
+                document.documentElement.setAttribute('data-theme', 'dark');
+                document.querySelector('.theme-icon').textContent = '☀️';
+            } else {
+                document.documentElement.removeAttribute('data-theme');
+                document.querySelector('.theme-icon').textContent = '🌙';
+            }
+        }
+    });
+}
