@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="个人作品集网站 - 展示我的项目和技能">
+    <meta name="keywords" content="作品集, 个人网站, 项目展示, 前端开发">
+    <title data-lang="nav_portfolio">我的作品集</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <div class="nav-container">
+                <div class="nav-logo">
+                    <h1 data-lang="nav_portfolio">我的作品集</h1>
+                </div>
+                <ul class="nav-menu">
+                    <li class="nav-item">
+                        <a href="#home" class="nav-link" data-lang="nav_home">首页</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#about" class="nav-link" data-lang="nav_about">关于我</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#projects" class="nav-link" data-lang="nav_projects">项目</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#contact" class="nav-link" data-lang="nav_contact">联系</a>
+                    </li>
+                </ul>
+                <div class="language-toggle">
+                    <button class="lang-toggle" onclick="toggleLanguage()" title="Switch to English">EN</button>
+                </div>
+                <div class="hamburger">
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                    <span class="bar"></span>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section id="home" class="hero">
+            <div class="hero-content">
+                <h1 class="hero-title" data-lang="hero_title">🌸 咿呀哈！乌萨奇 🌸</h1>
+                        <p class="hero-subtitle" data-lang="hero_subtitle">Chiikawa 世界最可爱的黄色小兔子！</p>
+                <button class="cta-button" onclick="scrollToSection('projects')" data-lang="cta_button">查看我的作品</button>
+            </div>
+        </section>
+
+        <section id="about" class="about">
+            <div class="container">
+                <h2 class="section-title" data-lang="about_title">🐰 关于我 🐰</h2>
+                <p class="section-subtitle" data-lang="about_subtitle">YanJunXiong - AI与Java技术专家</p>
+                <div class="about-content">
+                    <div class="about-text">
+                        <p data-lang="about_intro_1">你好！我是YanJunXiong，一名热爱技术的AI与Java开发专家 🚀</p>
+                        <p data-lang="about_intro_2">我擅长使用AI技术解决复杂问题，熟练掌握Java编程语言，在前沿技术领域有着丰富的实践经验。除了技术之外，我热爱旅游，喜欢用脚步丈量世界，也喜欢可爱的乌萨奇，相信技术也可以很温暖！</p>
+                        <p data-lang="about_intro_3">我相信AI技术将改变世界，而Java是企业级应用的基石。让我们一起用技术创造更美好的未来吧 🌟</p>
+                        
+                        <div class="skills">
+                            <h3 data-lang="about_skills_title">💻 技术技能</h3>
+                            <div class="skill-tags">
+                                <span class="skill-tag" style="background: #ff6b6b;" data-lang="skill_java">Java (最熟悉)</span>
+                                <span class="skill-tag" style="background: #4ecdc4;" data-lang="skill_c">C语言</span>
+                                <span class="skill-tag" style="background: #45b7d1;" data-lang="skill_python">Python</span>
+                                <span class="skill-tag" style="background: #96ceb4;" data-lang="skill_vue">Vue.js</span>
+                                <span class="skill-tag" style="background: #feca57;" data-lang="skill_mongodb">MongoDB</span>
+                                <span class="skill-tag" style="background: #ff9ff3;" data-lang="skill_ai">AI/机器学习</span>
+                            </div>
+                        </div>
+
+                        <div class="timeline">
+                            <h3 data-lang="about_timeline_title">🎓 专业经历</h3>
+                            <div class="timeline-item">
+                                <div class="timeline-year">2010-2014</div>
+                                <div class="timeline-content">
+                                    <h4 data-lang="about_timeline_tsinghua">清华大学</h4>
+                                    <p data-lang="about_timeline_tsinghua_desc">计算机科学与技术 本科</p>
+                                </div>
+                            </div>
+                            <div class="timeline-item">
+                                <div class="timeline-year">2014-2016</div>
+                                <div class="timeline-content">
+                                    <h4 data-lang="about_timeline_stanford">斯坦福大学</h4>
+                                    <p data-lang="about_timeline_stanford_desc">计算机科学 硕士</p>
+                                </div>
+                            </div>
+                            <div class="timeline-item">
+                                <div class="timeline-year">2017-2020</div>
+                                <div class="timeline-content">
+                                    <h4 data-lang="about_timeline_google">Google</h4>
+                                    <p data-lang="about_timeline_google_desc">软件工程师</p>
+                                </div>
+                            </div>
+                            <div class="timeline-item">
+                                <div class="timeline-year">2021-2023</div>
+                                <div class="timeline-content">
+                                    <h4 data-lang="about_timeline_openai">OpenAI</h4>
+                                    <p data-lang="about_timeline_openai_desc">软件工程师</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="achievements">
+                            <h3 data-lang="about_achievements_title">🏆 个人成就</h3>
+                            <div class="achievement-list">
+                                <div class="achievement-item" data-lang="about_achievement_tsinghua">🎓 清华大学优秀毕业生</div>
+                                <div class="achievement-item" data-lang="about_achievement_mvp">🏅 微软MVP (Most Valuable Professional)</div>
+                                <div class="achievement-item" data-lang="about_achievement_huawei">🌟 华为开发者认证</div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="about-image">
+                        <img src="images/1.png" alt="YanJunXiong个人照片" class="profile-img">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="projects" class="projects">
+            <div class="container">
+                <h2 class="section-title" data-lang="projects_title">项目展示</h2>
+                <div class="projects-grid">
+                    <div class="project-card" onclick="showProjectDetails('project1')">
+                        <div class="project-image">
+                            <img src="images/project1.jpg" alt="项目1" onerror="this.src='images/default-project.jpg'">
+                        </div>
+                        <div class="project-info">
+                            <h3 data-lang="project1_title">智能AI助手</h3>
+                            <p data-lang="project1_desc">基于深度学习的智能对话系统</p>
+                            <div class="project-tags">
+                                <span class="project-tag">AI</span>
+                                <span class="project-tag">Python</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-card" onclick="showProjectDetails('project2')">
+                        <div class="project-image">
+                            <img src="images/project2.jpg" alt="项目2" onerror="this.src='images/default-project.jpg'">
+                        </div>
+                        <div class="project-info">
+                            <h3 data-lang="project2_title">企业级Java应用</h3>
+                            <p data-lang="project2_desc">高性能微服务架构解决方案</p>
+                            <div class="project-tags">
+                                <span class="project-tag">Java</span>
+                                <span class="project-tag">Spring</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="project-card" onclick="showProjectDetails('project3')">
+                        <div class="project-image">
+                            <img src="images/project3.jpg" alt="项目3" onerror="this.src='images/default-project.jpg'">
+                        </div>
+                        <div class="project-info">
+                            <h3 data-lang="project3_title">旅游分享平台</h3>
+                            <p data-lang="project3_desc">记录美好旅行时光的应用</p>
+                            <div class="project-tags">
+                                <span class="project-tag">Vue.js</span>
+                                <span class="project-tag">MongoDB</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact" class="contact">
+            <div class="container">
+                <h2 class="section-title" data-lang="contact_title">📧 联系我 💌</h2>
+                <p class="section-subtitle" data-lang="contact_subtitle">让我们一起交流合作！</p>
+                <div class="contact-content">
+                    <div class="contact-info">
+                        <p data-lang="contact_intro">如果您对我的工作感兴趣，欢迎与我联系！</p>
+                        <div class="contact-details">
+                            <p><strong data-lang="contact_email_label">💌 邮箱：</strong> 634009266@qq.com</p>
+                            <p><strong data-lang="contact_website_label">🌐 个人网页：</strong> <a href="#" onclick="openPersonalWebsite()" style="color: #3498db;" data-lang="contact_website_link">点击访问</a></p>
+                            <p data-lang="contact_location">📍 中国，北京</p>
+                        </div>
+                        <div class="social-media">
+                            <h4 data-lang="contact_social_title">🌟 社交媒体</h4>
+                            <div class="social-links-vertical">
+                                <a href="#" onclick="openSocialLink('github')" class="social-link" data-lang="contact_github">📱 GitHub</a>
+                                <a href="#" onclick="openSocialLink('linkedin')" class="social-link" data-lang="contact_linkedin">💼 LinkedIn</a>
+                                <a href="#" onclick="openSocialLink('twitter')" class="social-link" data-lang="contact_twitter">🐦 Twitter</a>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="contact-form-container">
+                        <h3 data-lang="contact_form_title">📝 发送消息</h3>
+                        <form class="contact-form" onsubmit="handleSubmit(event)">
+                            <div class="form-group">
+                                <label for="name" data-lang="contact_form_name">姓名 *</label>
+                                <input type="text" id="name" name="name" placeholder="请输入您的姓名" required data-lang-placeholder="contact_form_name_placeholder">
+                            </div>
+                            <div class="form-group">
+                                <label for="email" data-lang="contact_form_email">邮箱 *</label>
+                                <input type="email" id="email" name="email" placeholder="请输入您的邮箱地址" required data-lang-placeholder="contact_form_email_placeholder">
+                            </div>
+                            <div class="form-group">
+                                <label for="message" data-lang="contact_form_message">留言 *</label>
+                                <textarea id="message" name="message" placeholder="请输入您想对我说的话..." rows="6" required data-lang-placeholder="contact_form_message_placeholder"></textarea>
+                            </div>
+                            <button type="submit" class="submit-btn" data-lang="contact_form_submit">🚀 发送消息</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3 data-lang="footer_links">快速链接</h3>
+                    <ul>
+                        <li><a href="#home" data-lang="nav_home">首页</a></li>
+                        <li><a href="#about" data-lang="nav_about">关于我</a></li>
+                        <li><a href="#projects" data-lang="nav_projects">项目</a></li>
+                        <li><a href="#contact" data-lang="nav_contact">联系</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h3 data-lang="footer_social">社交媒体</h3>
+                    <div class="social-links">
+                        <a href="#" onclick="openSocialLink('github')">GitHub</a>
+                        <a href="#" onclick="openSocialLink('linkedin')">LinkedIn</a>
+                        <a href="#" onclick="openSocialLink('twitter')">Twitter</a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h3 data-lang="footer_contact">联系方式</h3>
+                    <p data-lang="footer_email">邮箱: 634009266@qq.com</p>
+                    <p data-lang="footer_address">地址: 中国，北京</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p data-lang="footer_copyright">&copy; 2024 我的作品集. 保留所有权利.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="main.js"></script>
+    <script src="languages.js"></script>
+</body>
+</html>
